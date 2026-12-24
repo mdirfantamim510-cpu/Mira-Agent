@@ -1,0 +1,143 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.mira"
+4    android:versionCode="1"
+5    android:versionName="0.2" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+11-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:2:3-68
+11-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:2:20-66
+12    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+12-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:3:3-74
+12-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:3:20-72
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:4:3-64
+13-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:4:20-62
+14    <uses-permission android:name="android.permission.READ_CONTACTS" />
+14-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:5:3-69
+14-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:5:20-67
+15    <uses-permission android:name="android.permission.CALL_PHONE" />
+15-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:6:3-66
+15-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:6:20-64
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:7:3-74
+16-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:7:20-72
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+17-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:8:3-85
+17-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:8:20-83
+18    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+18-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:9:3-74
+18-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:9:20-72
+19
+20    <queries>
+20-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:10:3-14:13
+21        <intent>
+21-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:5-132
+22            <action android:name="android.intent.action.MAIN" />
+22-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:13-64
+22-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:21-62
+23
+24            <category android:name="android.intent.category.LAUNCHER" />
+24-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:64-123
+24-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:74-121
+25        </intent>
+26        <intent>
+26-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:12:5-80
+27            <action android:name="android.speech.RecognitionService" />
+27-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:12:13-71
+27-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:12:21-69
+28        </intent>
+29        <intent>
+29-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:13:5-80
+30            <action android:name="android.intent.action.TTS_SERVICE" />
+30-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:13:13-71
+30-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:13:21-69
+31        </intent>
+32    </queries>
+33
+34    <application
+34-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:3-27:17
+35        android:allowBackup="false"
+35-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:16-43
+36        android:debuggable="true"
+37        android:extractNativeLibs="false"
+38        android:icon="@drawable/logo"
+38-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:71-100
+39        android:label="Mira Agent"
+39-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:44-70
+40        android:theme="@android:style/Theme.Material.NoActionBar" >
+40-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:101-158
+41        <activity
+41-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:5-18:16
+42            android:name="com.example.mira.MainActivity"
+42-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:15-43
+43            android:exported="true"
+43-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:44-67
+44            android:launchMode="singleTop"
+44-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:68-98
+45            android:showWhenLocked="true" >
+45-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:99-128
+46            <intent-filter>
+46-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:17:7-148
+47                <action android:name="android.intent.action.MAIN" />
+47-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:13-64
+47-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:21-62
+48
+49                <category android:name="android.intent.category.LAUNCHER" />
+49-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:64-123
+49-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:74-121
+50            </intent-filter>
+51        </activity>
+52
+53        <service
+53-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:5-21:15
+54            android:name="com.example.mira.Listener"
+54-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:14-38
+55            android:exported="true"
+55-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:39-62
+56            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+56-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:63-137
+57            <intent-filter>
+57-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:20:7-119
+58                <action android:name="android.service.notification.NotificationListenerService" />
+58-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:20:22-103
+58-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:20:30-101
+59            </intent-filter>
+60        </service>
+61        <service
+61-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:5-25:15
+62            android:name="com.example.mira.Screen"
+62-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:14-36
+63            android:exported="true"
+63-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:37-60
+64            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+64-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:61-127
+65            <intent-filter>
+65-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:23:7-112
+66                <action android:name="android.accessibilityservice.AccessibilityService" />
+66-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:23:22-96
+66-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:23:30-94
+67            </intent-filter>
+68
+69            <meta-data
+69-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:24:7-92
+70                android:name="android.accessibilityservice"
+70-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:24:18-61
+71                android:resource="@xml/a11y" />
+71-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:24:62-90
+72        </service>
+73        <service
+73-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:5-104
+74            android:name="com.example.mira.Wake"
+74-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:14-34
+75            android:exported="false"
+75-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:35-59
+76            android:foregroundServiceType="microphone" />
+76-->/workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:60-102
+77    </application>
+78
+79</manifest>

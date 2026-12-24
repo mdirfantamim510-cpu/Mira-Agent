@@ -1,0 +1,2 @@
+int drawable logo 0x7f010000
+int xml a11y 0x7f020000

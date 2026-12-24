@@ -1,0 +1,7 @@
+com.example.mira.app-pngs-0 /workspaces/Mira-Agent/app/build/generated/res/pngs/debug
+com.example.mira.app-resValues-1 /workspaces/Mira-Agent/app/build/generated/res/resValues/debug
+com.example.mira.app-packageDebugResources-2 /workspaces/Mira-Agent/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.mira.app-packageDebugResources-3 /workspaces/Mira-Agent/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.mira.app-debug-4 /workspaces/Mira-Agent/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.mira.app-debug-5 /workspaces/Mira-Agent/app/src/debug/res
+com.example.mira.app-main-6 /workspaces/Mira-Agent/app/src/main/res

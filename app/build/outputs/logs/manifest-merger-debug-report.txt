@@ -1,0 +1,151 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:1:1-28:12
+INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:1:1-28:12
+INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:1:1-28:12
+INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:1:1-28:12
+MERGED from [sherpa.aar] /home/codespace/.gradle/caches/8.10.2/transforms/6aaacfb56a94ef98bd10018fa43225fd/transformed/sherpa/AndroidManifest.xml:2:1-7:12
+MERGED from [cz.adaptech.tesseract4android:tesseract4android:4.7.0] /home/codespace/.gradle/caches/8.10.2/transforms/54866135edad5ad1fa993d50aeb40735/transformed/tesseract4android-4.7.0/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:2:3-68
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:2:20-66
+uses-permission#android.permission.ANSWER_PHONE_CALLS
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:3:3-74
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:3:20-72
+uses-permission#android.permission.INTERNET
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:4:3-64
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:4:20-62
+uses-permission#android.permission.READ_CONTACTS
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:5:3-69
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:5:20-67
+uses-permission#android.permission.CALL_PHONE
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:6:3-66
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:6:20-64
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:7:3-74
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:7:20-72
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:8:3-85
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:8:20-83
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:9:3-74
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:9:20-72
+queries
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:10:3-14:13
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:5-132
+action#android.intent.action.MAIN
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:13-64
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:21-62
+category#android.intent.category.LAUNCHER
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:64-123
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:11:74-121
+intent#action:name:android.speech.RecognitionService
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:12:5-80
+action#android.speech.RecognitionService
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:12:13-71
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:12:21-69
+intent#action:name:android.intent.action.TTS_SERVICE
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:13:5-80
+action#android.intent.action.TTS_SERVICE
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:13:13-71
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:13:21-69
+application
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:3-27:17
+INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:3-27:17
+	android:extractNativeLibs
+		INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:44-70
+	android:icon
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:71-100
+	android:allowBackup
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:16-43
+	android:theme
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:15:101-158
+activity#com.example.mira.MainActivity
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:5-18:16
+	android:showWhenLocked
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:99-128
+	android:launchMode
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:68-98
+	android:exported
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:44-67
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:16:15-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:17:7-148
+service#com.example.mira.Listener
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:5-21:15
+	android:exported
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:39-62
+	android:permission
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:63-137
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:19:14-38
+intent-filter#action:name:android.service.notification.NotificationListenerService
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:20:7-119
+action#android.service.notification.NotificationListenerService
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:20:22-103
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:20:30-101
+service#com.example.mira.Screen
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:5-25:15
+	android:exported
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:37-60
+	android:permission
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:61-127
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:22:14-36
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:23:7-112
+action#android.accessibilityservice.AccessibilityService
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:23:22-96
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:23:30-94
+meta-data#android.accessibilityservice
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:24:7-92
+	android:resource
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:24:62-90
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:24:18-61
+service#com.example.mira.Wake
+ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:5-104
+	android:exported
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:35-59
+	android:foregroundServiceType
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:60-102
+	android:name
+		ADDED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml:26:14-34
+uses-sdk
+INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
+INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
+MERGED from [sherpa.aar] /home/codespace/.gradle/caches/8.10.2/transforms/6aaacfb56a94ef98bd10018fa43225fd/transformed/sherpa/AndroidManifest.xml:5:5-44
+MERGED from [sherpa.aar] /home/codespace/.gradle/caches/8.10.2/transforms/6aaacfb56a94ef98bd10018fa43225fd/transformed/sherpa/AndroidManifest.xml:5:5-44
+MERGED from [cz.adaptech.tesseract4android:tesseract4android:4.7.0] /home/codespace/.gradle/caches/8.10.2/transforms/54866135edad5ad1fa993d50aeb40735/transformed/tesseract4android-4.7.0/AndroidManifest.xml:5:5-44
+MERGED from [cz.adaptech.tesseract4android:tesseract4android:4.7.0] /home/codespace/.gradle/caches/8.10.2/transforms/54866135edad5ad1fa993d50aeb40735/transformed/tesseract4android-4.7.0/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /workspaces/Mira-Agent/app/src/main/AndroidManifest.xml
