@@ -14,6 +14,7 @@ jobs:
 
       - name: Build Debug APK
         run: |
+          unset ANDROID_SDK_ROOT
           chmod +x gradlew
           ./gradlew :app:assembleDebug
 
